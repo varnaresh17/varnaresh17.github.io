@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-11-27T12:19:26.059695+00:00",
-  "previousUpdatedAt": "2026-11-26T12:22:37.064262+00:00",
+  "updatedAt": "2026-11-28T12:07:46.186386+00:00",
+  "previousUpdatedAt": "2026-11-27T12:19:26.059695+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4306,
-      "recent": 3824
+      "all": 4312,
+      "recent": 3829
     },
     "h_index": {
       "all": 26,
@@ -74,7 +74,7 @@
     },
     {
       "year": 2026,
-      "citations": 755
+      "citations": 760
     }
   ],
   "articles": [
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2620,
+      "citations": 2624,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 2
+      "change": 4
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -96,11 +96,11 @@
       "authors": "V Naresh, BS Ham",
       "publication": "Journal of Alloys and Compounds 664, 321-330, 2016",
       "year": "2016",
-      "citations": 129,
+      "citations": 130,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:Se3iqnhoufwC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6480509638258726099",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:4TOpqqG69KYC",
@@ -112,7 +112,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4TOpqqG69KYC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1437030354563017279",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": -1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:u5HHmVD_uO8C",
@@ -156,11 +156,11 @@
       "authors": "V Naresh, S Buddhudu",
       "publication": "Ceramics International 38 (3), 2325-2332, 2012",
       "year": "2012",
-      "citations": 81,
+      "citations": 82,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:9yKSN-GCB0IC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6994188787413439245",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:2osOgNQ5qMEC",
@@ -448,7 +448,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:0EnyYjriUFMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3192299180517768686",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": -1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:hMod-77fHWUC",
