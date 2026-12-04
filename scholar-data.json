@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-03T13:32:19.391975+00:00",
-  "previousUpdatedAt": "2026-12-02T13:25:42.438264+00:00",
+  "updatedAt": "2026-12-04T12:26:11.022005+00:00",
+  "previousUpdatedAt": "2026-12-03T13:32:19.391975+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4322,
-      "recent": 3839
+      "all": 4324,
+      "recent": 3840
     },
     "h_index": {
       "all": 26,
@@ -70,7 +70,7 @@
     },
     {
       "year": 2025,
-      "citations": 1022
+      "citations": 1023
     },
     {
       "year": 2026,
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2632,
+      "citations": 2634,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 2
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -586,7 +586,7 @@
       "id": "GbwKoHsAAAAJ:RGFaLdJalmkC",
       "title": "Nitride MXenes Beyond Carbides: Bridging the Gap Between Computational Prediction and Experimental Realization",
       "authors": "N Varnakavi, M Soroush",
-      "publication": "Advanced Functional Materials, e78575, 2026",
+      "publication": "Advanced Functional Materials 36 (89), e78575, 2026",
       "year": "2026",
       "citations": null,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:RGFaLdJalmkC",
