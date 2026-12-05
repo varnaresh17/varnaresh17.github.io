@@ -2,8 +2,8 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-04T12:26:11.022005+00:00",
-  "previousUpdatedAt": "2026-12-03T13:32:19.391975+00:00",
+  "updatedAt": "2026-12-05T12:14:11.816034+00:00",
+  "previousUpdatedAt": "2026-12-04T12:26:11.022005+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
@@ -11,7 +11,7 @@
   "metrics": {
     "citations": {
       "all": 4324,
-      "recent": 3840
+      "recent": 3841
     },
     "h_index": {
       "all": 26,
@@ -70,11 +70,11 @@
     },
     {
       "year": 2025,
-      "citations": 1023
+      "citations": 1022
     },
     {
       "year": 2026,
-      "citations": 766
+      "citations": 768
     }
   ],
   "articles": [
@@ -88,7 +88,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 2
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
