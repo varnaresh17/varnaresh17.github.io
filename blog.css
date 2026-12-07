@@ -66,3 +66,28 @@
     line-height: 1.8;
   }
 }
+
+.blog-post + .blog-post {
+  margin-top: 36px;
+}
+.blog-post-body h4 {
+  margin: 32px 0 16px;
+  font: 700 1.25rem/1.4 Arial, Helvetica, sans-serif;
+  letter-spacing: -.015em;
+}
+.blog-post-reading {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 1rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.blog-post-reading p {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+.blog-post-reading a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
