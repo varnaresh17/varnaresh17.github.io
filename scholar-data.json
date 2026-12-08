@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-07T12:26:49.045951+00:00",
-  "previousUpdatedAt": "2026-12-06T12:09:09.130162+00:00",
+  "updatedAt": "2026-12-08T12:24:16.224028+00:00",
+  "previousUpdatedAt": "2026-12-07T12:26:49.045951+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4328,
-      "recent": 3845
+      "all": 4330,
+      "recent": 3847
     },
     "h_index": {
       "all": 26,
@@ -58,11 +58,11 @@
     },
     {
       "year": 2022,
-      "citations": 442
+      "citations": 443
     },
     {
       "year": 2023,
-      "citations": 598
+      "citations": 597
     },
     {
       "year": 2024,
@@ -74,7 +74,7 @@
     },
     {
       "year": 2026,
-      "citations": 771
+      "citations": 773
     }
   ],
   "articles": [
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2635,
+      "citations": 2637,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 2
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -148,7 +148,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:bEWYMUwI8FkC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6986319982124132517",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:9yKSN-GCB0IC",
@@ -256,7 +256,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:maZDTaKrznsC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18442414654344812045",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:Wp0gIr-vW9MC",
@@ -556,7 +556,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:RGFaLdJalmkC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17757691785414355287",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": null
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:IjCSPb-OGe4C",
