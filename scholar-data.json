@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-12T12:26:27.112558+00:00",
-  "previousUpdatedAt": "2026-12-11T12:48:40.419423+00:00",
+  "updatedAt": "2026-12-13T12:23:34.487336+00:00",
+  "previousUpdatedAt": "2026-12-12T12:26:27.112558+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4338,
-      "recent": 3855
+      "all": 4341,
+      "recent": 3859
     },
     "h_index": {
       "all": 26,
@@ -54,15 +54,15 @@
     },
     {
       "year": 2021,
-      "citations": 183
+      "citations": 184
     },
     {
       "year": 2022,
-      "citations": 443
+      "citations": 445
     },
     {
       "year": 2023,
-      "citations": 597
+      "citations": 594
     },
     {
       "year": 2024,
@@ -70,11 +70,11 @@
     },
     {
       "year": 2025,
-      "citations": 1024
+      "citations": 1027
     },
     {
       "year": 2026,
-      "citations": 778
+      "citations": 779
     }
   ],
   "articles": [
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2642,
+      "citations": 2645,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 5
+      "change": 3
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -220,7 +220,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:GnPB-g6toBAC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8043160662426432079",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:d1gkVwhDpl0C",
@@ -244,7 +244,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:iH-uZ7U-co4C",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17022196460609566211",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:maZDTaKrznsC",
@@ -460,7 +460,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:qxL8FJ1GzNcC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2155587270803610459",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:hMod-77fHWUC",
