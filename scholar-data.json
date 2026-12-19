@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-18T16:51:10.575001+00:00",
-  "previousUpdatedAt": "2026-12-17T11:57:49.677786+00:00",
+  "updatedAt": "2026-12-19T15:57:16.170845+00:00",
+  "previousUpdatedAt": "2026-12-18T16:51:10.575001+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4349,
-      "recent": 3866
+      "all": 4357,
+      "recent": 3875
     },
     "h_index": {
       "all": 26,
@@ -62,7 +62,7 @@
     },
     {
       "year": 2023,
-      "citations": 596
+      "citations": 597
     },
     {
       "year": 2024,
@@ -70,11 +70,11 @@
     },
     {
       "year": 2025,
-      "citations": 980
+      "citations": 982
     },
     {
       "year": 2026,
-      "citations": 830
+      "citations": 836
     }
   ],
   "articles": [
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2652,
+      "citations": 2659,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 7
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -180,11 +180,11 @@
       "authors": "CP Reddy, V Naresh, KTR Reddy",
       "publication": "Optical Materials 51, 154-161, 2016",
       "year": "2016",
-      "citations": 67,
+      "citations": 68,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:LkGwnXOMwfcC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5312260121365394141",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:M3ejUd6NZC8C",
