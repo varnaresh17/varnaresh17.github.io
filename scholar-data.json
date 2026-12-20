@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-19T15:57:16.170845+00:00",
-  "previousUpdatedAt": "2026-12-18T16:51:10.575001+00:00",
+  "updatedAt": "2026-12-20T16:14:36.336825+00:00",
+  "previousUpdatedAt": "2026-12-19T15:57:16.170845+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4357,
-      "recent": 3875
+      "all": 4362,
+      "recent": 3879
     },
     "h_index": {
       "all": 26,
@@ -54,7 +54,7 @@
     },
     {
       "year": 2021,
-      "citations": 183
+      "citations": 184
     },
     {
       "year": 2022,
@@ -62,11 +62,11 @@
     },
     {
       "year": 2023,
-      "citations": 597
+      "citations": 596
     },
     {
       "year": 2024,
-      "citations": 798
+      "citations": 799
     },
     {
       "year": 2025,
@@ -74,7 +74,7 @@
     },
     {
       "year": 2026,
-      "citations": 836
+      "citations": 838
     }
   ],
   "articles": [
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2659,
+      "citations": 2663,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 7
+      "change": 4
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -96,11 +96,11 @@
       "authors": "V Naresh, BS Ham",
       "publication": "Journal of Alloys and Compounds 664, 321-330, 2016",
       "year": "2016",
-      "citations": 130,
+      "citations": 131,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:Se3iqnhoufwC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6480509638258726099",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:4TOpqqG69KYC",
@@ -144,11 +144,11 @@
       "authors": "V Naresh, PR Cha, N Lee",
       "publication": "ACS Applied Materials & Interfaces 16 (15), 19068-19080, 2024",
       "year": "2024",
-      "citations": 87,
+      "citations": 88,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:bEWYMUwI8FkC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6986319982124132517",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:9yKSN-GCB0IC",
@@ -184,7 +184,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:LkGwnXOMwfcC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5312260121365394141",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:M3ejUd6NZC8C",
@@ -216,11 +216,11 @@
       "authors": "K Gupta, B Yuan, C Chen, N Varnakavi, ML Fu",
       "publication": "Chemical Engineering Journal 369, 803-812, 2019",
       "year": "2019",
-      "citations": 61,
+      "citations": 60,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:GnPB-g6toBAC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8043160662426432079",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": -1
     },
     {
       "id": "GbwKoHsAAAAJ:d1gkVwhDpl0C",
