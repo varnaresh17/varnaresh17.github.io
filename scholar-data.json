@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-21T20:20:12.381990+00:00",
-  "previousUpdatedAt": "2026-12-20T16:14:36.336825+00:00",
+  "updatedAt": "2026-12-22T18:03:01.562097+00:00",
+  "previousUpdatedAt": "2026-12-21T20:20:12.381990+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4362,
-      "recent": 3879
+      "all": 4365,
+      "recent": 3882
     },
     "h_index": {
       "all": 26,
@@ -74,7 +74,7 @@
     },
     {
       "year": 2026,
-      "citations": 838
+      "citations": 841
     }
   ],
   "articles": [
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2663,
+      "citations": 2664,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
@@ -451,6 +451,18 @@
       "change": 0
     },
     {
+      "id": "GbwKoHsAAAAJ:hMod-77fHWUC",
+      "title": "Defect Passivation via Dual‐Ligand Surface Modification for Bright and Stable Blue Emission in CsPbBr3 Nanoplatelets",
+      "authors": "N Varnakavi, JL Velpugonda, A Kala, M Yerich, D Jones, Z Xing, ...",
+      "publication": "Advanced Optical Materials 13 (27), e01375, 2025",
+      "year": "2025",
+      "citations": 12,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:hMod-77fHWUC",
+      "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10292692747222546962",
+      "firstSeen": "2026-11-20T04:57:43.753551+00:00",
+      "change": 1
+    },
+    {
       "id": "GbwKoHsAAAAJ:qxL8FJ1GzNcC",
       "title": "Synthesis and photoluminescent characteristics of Sm3+-doped Ba3 (PO4) 2 phosphor hierarchical architectures",
       "authors": "CB Ballipalli, R Rajavaram, V Naresh, D Thatikayala, D Kim, DS Shin, ...",
@@ -459,18 +471,6 @@
       "citations": 12,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:qxL8FJ1GzNcC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2155587270803610459",
-      "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
-    },
-    {
-      "id": "GbwKoHsAAAAJ:hMod-77fHWUC",
-      "title": "Defect Passivation via Dual‐Ligand Surface Modification for Bright and Stable Blue Emission in CsPbBr3 Nanoplatelets",
-      "authors": "N Varnakavi, JL Velpugonda, A Kala, M Yerich, D Jones, Z Xing, ...",
-      "publication": "Advanced Optical Materials 13 (27), e01375, 2025",
-      "year": "2025",
-      "citations": 11,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:hMod-77fHWUC",
-      "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10292692747222546962",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
       "change": 0
     },
@@ -492,11 +492,11 @@
       "authors": "J Fang, A Kala, R Johnson, D Sharp, R Chen, C Chang, C Munley, ...",
       "publication": "Nature Communications 16 (1), 10099, 2025",
       "year": "2025",
-      "citations": 4,
+      "citations": 5,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:NMxIlDl6LWMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14614525341510217802",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:ufrVoPGSRksC",
