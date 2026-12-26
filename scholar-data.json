@@ -2,16 +2,16 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-25T17:51:22.182208+00:00",
-  "previousUpdatedAt": "2026-12-24T17:50:22.384214+00:00",
+  "updatedAt": "2026-12-26T16:54:17.689074+00:00",
+  "previousUpdatedAt": "2026-12-25T17:51:22.182208+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
   },
   "metrics": {
     "citations": {
-      "all": 4369,
-      "recent": 3885
+      "all": 4370,
+      "recent": 3886
     },
     "h_index": {
       "all": 26,
@@ -58,15 +58,15 @@
     },
     {
       "year": 2022,
-      "citations": 443
+      "citations": 444
     },
     {
       "year": 2023,
-      "citations": 596
+      "citations": 595
     },
     {
       "year": 2024,
-      "citations": 799
+      "citations": 800
     },
     {
       "year": 2025,
@@ -84,11 +84,11 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2667,
+      "citations": 2668,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
+      "change": 1
     },
     {
       "id": "GbwKoHsAAAAJ:Se3iqnhoufwC",
