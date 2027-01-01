@@ -2,8 +2,8 @@
   "version": 1,
   "status": "ready",
   "profileUrl": "https://scholar.google.com/citations?user=GbwKoHsAAAAJ",
-  "updatedAt": "2026-12-31T18:53:24.546436+00:00",
-  "previousUpdatedAt": "2026-12-30T23:19:23.548421+00:00",
+  "updatedAt": "2027-01-01T18:56:05.219789+00:00",
+  "previousUpdatedAt": "2026-12-31T18:53:24.546436+00:00",
   "source": "Google Scholar via SerpApi",
   "author": {
     "name": "Varnakavi Naresh"
@@ -22,7 +22,7 @@
       "recent": 32
     }
   },
-  "recentLabel": "Since 2021",
+  "recentLabel": "Since 2022",
   "citationsByYear": [
     {
       "year": 2014,
@@ -58,11 +58,11 @@
     },
     {
       "year": 2022,
-      "citations": 444
+      "citations": 446
     },
     {
       "year": 2023,
-      "citations": 595
+      "citations": 592
     },
     {
       "year": 2024,
@@ -70,11 +70,11 @@
     },
     {
       "year": 2025,
-      "citations": 985
+      "citations": 987
     },
     {
       "year": 2026,
-      "citations": 839
+      "citations": 837
     }
   ],
   "articles": [
@@ -84,7 +84,7 @@
       "authors": "V Naresh, N Lee",
       "publication": "Sensors 21 (4), 1109, 2021",
       "year": "2021",
-      "citations": 2670,
+      "citations": 2671,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:4DMP91E08xMC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5947667453332017906",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
@@ -100,7 +100,7 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:Se3iqnhoufwC",
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6480509638258726099",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": -1
+      "change": 0
     },
     {
       "id": "GbwKoHsAAAAJ:4TOpqqG69KYC",
@@ -427,18 +427,6 @@
       "change": 0
     },
     {
-      "id": "GbwKoHsAAAAJ:0EnyYjriUFMC",
-      "title": "Emission analysis of Pr3+ & Dy3+ ions doped Li2O-LiF-B2O3-ZnO glasses",
-      "authors": "L Vijayalakshmi, V Naresh, BH Rudramadevi, S Buddhudu",
-      "publication": "Int. J. Eng. Sci 4 (9), 19-25, 2014",
-      "year": "2014",
-      "citations": 15,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:0EnyYjriUFMC",
-      "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3192299180517768686",
-      "firstSeen": "2026-11-20T04:57:43.753551+00:00",
-      "change": 0
-    },
-    {
       "id": "GbwKoHsAAAAJ:8k81kl-MbHgC",
       "title": "Optical and spectral analysis of Pr3+ doped lithium zinc fluoro telluro phosphate glasses",
       "authors": "CP Reddy, V Naresh, KTR Reddy",
@@ -449,6 +437,18 @@
       "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3862805122408586155",
       "firstSeen": "2026-11-20T04:57:43.753551+00:00",
       "change": 0
+    },
+    {
+      "id": "GbwKoHsAAAAJ:0EnyYjriUFMC",
+      "title": "Emission analysis of Pr3+ & Dy3+ ions doped Li2O-LiF-B2O3-ZnO glasses",
+      "authors": "L Vijayalakshmi, V Naresh, BH Rudramadevi, S Buddhudu",
+      "publication": "Int. J. Eng. Sci 4 (9), 19-25, 2014",
+      "year": "2014",
+      "citations": 14,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GbwKoHsAAAAJ&pagesize=100&citation_for_view=GbwKoHsAAAAJ:0EnyYjriUFMC",
+      "citingUrl": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3192299180517768686",
+      "firstSeen": "2026-11-20T04:57:43.753551+00:00",
+      "change": -1
     },
     {
       "id": "GbwKoHsAAAAJ:hMod-77fHWUC",
